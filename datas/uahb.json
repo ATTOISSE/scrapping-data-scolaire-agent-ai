@@ -1,0 +1,294 @@
+[
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES (FSJP)", 
+        "departements": "DEPARTEMENT DES SCIENCES JURIDIQUES", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "LICENCE",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "LICENCE DROIT PUBLIC"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES (FSJP)", 
+        "departements": "DEPARTEMENT DES SCIENCES JURIDIQUES", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "LICENCE",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "LICENCE DROIT PRIVE"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES (FSJP)", 
+        "departements": "DEPARTEMENT DES SCIENCES JURIDIQUES", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "MASTER",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "MASTER DROIT NOTORIAL"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES (FSJP)", 
+        "departements": "DEPARTEMENT DES SCIENCES JURIDIQUES", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "MASTER",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "MASTER JURISTE ET CONSEIL D’ENTREPRISE"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES (FSJP)", 
+        "departements": "DEPARTEMENT DES SCIENCES JURIDIQUES", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "MASTER",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "MASTER ACTIVITES MARITIMES ET PORTUAIRES"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES (FSJP)", 
+        "departements": "DEPARTEMENT DES SCIENCES JURIDIQUES", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "MASTER",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "MASTER CARRIERES JUDICIAIRES, SCIENCES CRIMINELLES"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES (FSJP)", 
+        "departements": "DEPARTEMENT DES SCIENCES JURIDIQUES", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "MASTER",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "MASTER MANAGEMENT PUBLIC ET RELATIONS INTERNATIONALES"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTE DES SCIENCES JURIDIQUES ET POLITIQUES (FSJP)", 
+        "departements": "DEPARTEMENT DES SCIENCES JURIDIQUES", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "MASTER",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "MASTER FISCALITÉ"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTÉ DES SCIENCES ÉCONOMIQUES ET DE GESTION (FASEG)", 
+        "departements": "DÉPARTEMENT DES SCIENCES DE GESTION", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "LICENCE",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "LICENCE FINANCES ET COMPTABILITE"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTÉ DES SCIENCES ÉCONOMIQUES ET DE GESTION (FASEG)", 
+        "departements": "DÉPARTEMENT DES SCIENCES DE GESTION", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "LICENCE",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "LICENCE BANQUE ET ASSURANCE"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTÉ DES SCIENCES ÉCONOMIQUES ET DE GESTION (FASEG)", 
+        "departements": "DÉPARTEMENT DES SCIENCES DE GESTION", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "MASTER",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "MASTER FINANCES ET COMPTABILITE"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTÉ DES SCIENCES ÉCONOMIQUES ET DE GESTION (FASEG)", 
+        "departements": "DÉPARTEMENT DES SCIENCES DE GESTION", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "MASTER",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "MASTER AUDIT ET CONTROLE DE GESTION"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTÉ DES SCIENCES ET TECHNOLOGIES (FST)", 
+        "departements": "DÉPARTEMENT DES SCIENCES ET TECHNOLOGIES DE L’INFORMATION ET DE LA COMMUNICATION", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "LICENCE",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "LICENCE INFORMATIQUE"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTÉ DES SCIENCES ET TECHNOLOGIES (FST)", 
+        "departements": "DÉPARTEMENT DES SCIENCES ET TECHNOLOGIES DE L’INFORMATION ET DE LA COMMUNICATION", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "LICENCE",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "LICENCE RESEAUX ET TELECOMMUNICATIONS"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTÉ DES SCIENCES ET TECHNOLOGIES (FST)", 
+        "departements": "DÉPARTEMENT DES SCIENCES ET TECHNOLOGIES DE L’INFORMATION ET DE LA COMMUNICATION", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "LICENCE",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "LICENCE  INTERNET ET MANAGEMENT"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTÉ DES SCIENCES ET TECHNOLOGIES (FST)", 
+        "departements": "DÉPARTEMENT DES SCIENCES ET TECHNOLOGIES DE L’INFORMATION ET DE LA COMMUNICATION", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "LICENCE",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "LICENCE SCIENCES DES DONNEES ET BIG DATA"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTÉ DES SCIENCES ET TECHNOLOGIES (FST)", 
+        "departements": "DÉPARTEMENT DES SCIENCES ET TECHNOLOGIES DE L’INFORMATION ET DE LA COMMUNICATION", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "LICENCE",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "LICENCE INFORMATIQUE APPLIQUEE A LA GESTION DES ENTREPRISES"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTÉ DES SCIENCES ET TECHNOLOGIES (FST)", 
+        "departements": "DÉPARTEMENT DES SCIENCES ET TECHNOLOGIES DE L’INFORMATION ET DE LA COMMUNICATION", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "LICENCE",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "LICENCE TECHNOLOGIES WEB, MOBILE ET MULTIMEDIA"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTÉ DES SCIENCES ET TECHNOLOGIES (FST)", 
+        "departements": "DÉPARTEMENT DES SCIENCES ET TECHNOLOGIES DE L’INFORMATION ET DE LA COMMUNICATION", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "LICENCE",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "LICENCE DEVOPS ET CLOUD"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTÉ DES SCIENCES ET TECHNOLOGIES (FST)", 
+        "departements": "DÉPARTEMENT DES SCIENCES ET TECHNOLOGIES DE L’INFORMATION ET DE LA COMMUNICATION", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "MASTER",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "MASTER INFORMATIQUE"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTÉ DES SCIENCES ET TECHNOLOGIES (FST)", 
+        "departements": "DÉPARTEMENT DES SCIENCES ET TECHNOLOGIES DE L’INFORMATION ET DE LA COMMUNICATION", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "MASTER",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "MASTER RESEAUX ET TELECOMMUNICATION"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTÉ DES SCIENCES ET TECHNOLOGIES (FST)", 
+        "departements": "DÉPARTEMENT DES SCIENCES ET TECHNOLOGIES DE L’INFORMATION ET DE LA COMMUNICATION", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "MASTER",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "MASTER INTELLIGENCE ARTIFICIELLE ET BIG DATA"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTÉ DES SCIENCES ET TECHNOLOGIES (FST)", 
+        "departements": "DÉPARTEMENT DES SCIENCES ET TECHNOLOGIES DE L’INFORMATION ET DE LA COMMUNICATION", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "MASTER",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "MASTER SECURITE DES SYSTEMES D’INFORMATION"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTÉ DES SCIENCES ET TECHNOLOGIES (FST)", 
+        "departements": "DÉPARTEMENT DES SCIENCES AGROALIMENTAIRES", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "BTS",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "BTS ANALYSES BIOLOGIQUES"
+    },  
+
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTÉ DES SCIENCES ET TECHNOLOGIES (FST)", 
+        "departements": "DÉPARTEMENT DES SCIENCES AGROALIMENTAIRES",
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "BTS",
+        "contact": "contact@uahb.sn - +221 33 824 01 24", 
+        "filieres": "BTS INDUSTRIES AGROALIMENTAIRES"
+    },
+
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTÉ DES SCIENCES ET TECHNOLOGIES (FST)", 
+        "departements": "DÉPARTEMENT DES SCIENCES AGROALIMENTAIRES", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "LICENCE",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "LICENCE INDUSTRIES AGROALIMENTAIRES"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTÉ DES SCIENCES ET TECHNOLOGIES (FST)", 
+        "departements": "DÉPARTEMENT DES SCIENCES AGROALIMENTAIRES", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "LICENCE",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "LICENCE AGRONOMIE ET PRODUCTION VEGETALE"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTÉ DES SCIENCES ET TECHNOLOGIES (FST)", 
+        "departements": "DÉPARTEMENT DES SCIENCES AGROALIMENTAIRES", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "MASTER",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "MASTER INDUSTRIES AGROALIMENTAIRES"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTÉ DES SCIENCES ET TECHNOLOGIES (FST)", 
+        "departements": "DÉPARTEMENT DES SCIENCES AGROALIMENTAIRES", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "MASTER",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "MASTER DEVELOPPEMENT AGRICOLE ET RURAL(DAR)"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTÉ DES SCIENCES DE LA SANTÉ (FSS)", 
+        "departements": "DÉPARTEMENT MÉDECINE", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "BTS",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "MEDECINE"
+    },
+
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTÉ DES SCIENCES DE LA SANTÉ (FSS)", 
+        "departements": "DÉPARTEMENT SANTÉ PUBLIQUE", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "LICENCE",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "LICENCE SANTE COMMUNAUTAIRE"
+    },
+    {
+        "ecole":"Université Amadou Hampate BA (UAHB)",
+        "faculte": "FACULTÉ DES SCIENCES DE LA SANTÉ (FSS)", 
+        "departements": "DÉPARTEMENT SANTÉ PUBLIQUE", 
+        "adresse": "Rocade fann, Bel-Air",
+        "diplome": "MASTER",
+        "contact": "contact@uahb.sn - +221 33 824 01 24",
+        "filieres": "MASTER SANTE MONDIALE ET DEVELOPPEMENT"
+    }
+
+]

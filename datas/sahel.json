@@ -1,0 +1,1372 @@
+[
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Administration publique",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Licence centrée sur la gestion des affaires publiques et les institutions."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Administration publique",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Master sur l’organisation et le management des administrations publiques."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Agrobusiness",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "BTS axé sur la gestion et le développement des entreprises agricoles et agroalimentaires."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Agroéquipement",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation spécialisée en conception, entretien et gestion des équipements agricoles."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Aménagement Paysager",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Programme dédié à la création, aménagement et entretien des espaces verts."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Aquaculture",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation en élevage aquatique et gestion des fermes piscicoles."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Assurance",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "BTS en assurance et gestion des risques financiers."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Automatique",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Programme en systèmes automatiques et robotisés."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Banque, conseiller clientèle",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation en relation clientèle bancaire et produits financiers."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Bio-informatique",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Ce master forme des experts à l'interface entre la biologie et l'informatique."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Biochimie",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "La Licence en Biochimie forme des spécialistes des mécanismes moléculaires du vivant, avec des applications en santé, en environnement et en agroalimentaire."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Bâtiment",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation complète en construction et gestion de bâtiments."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Chimie",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Une formation fondamentale et appliquée en chimie, offrant les compétences nécessaires pour travailler dans les secteurs de l’industrie, de l’environnement, de la santé, ou poursuivre en recherche."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Chimie",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Master couvrant les grands domaines de la chimie."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Chimie Physique",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Programme approfondi en chimie physique et modélisation."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Chimie analytique, contrôle, qualité et environnement",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Études en métrologie, validation analytique, gestion de la qualité et environnement."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Chimie moléculaire et Macromoléculaire",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation sur la chimie des molécules complexes et polymères."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Commerce International",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "BTS axé sur le commerce international et la logistique."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Commerce international et développement",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation sur le commerce international et les stratégies de développement."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Commerce électronique",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation axée sur le commerce en ligne et les technologies numériques."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Communication",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation sur les techniques modernes de communication et relations publiques."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Communication d'entreprise",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation en communication adaptée au monde de l’entreprise."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Communication et Industries Graphiques",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Programme en communication visuelle et industries graphiques."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Comptabilité et Gestion (CG)",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Programme en comptabilité, fiscalité et gestion financière."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Conduite et Gestion d'une Exploitation Agricole",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "BTS axé sur la gestion et la conduite d’exploitations agricoles modernes."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Contrats publics – Commande publique",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Master spécialisé en gestion juridique des marchés publics et de la commande publique."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Criminologie",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Licence spécialisée dans l’étude de la criminalité et la justice pénale."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Cryptologie et sécurité informatique",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Forme des experts en sécurité informatique."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Cyber Sécurité, Informatique et Réseaux",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "BTS spécialisé en cybersécurité et réseaux informatiques."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Data Sciences et IA",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation axée sur l'application des techniques d'IA et l'analyse de grandes quantités de données."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Design Graphique",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "BTS en conception visuelle et communication graphique."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Design et Architecture",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Programme dédié au design intérieur, extérieur et architecture."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Diplomatie et négociations internationales",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation spécialisée en diplomatie et techniques de négociation internationale."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Domotique et Bâtiments Communicants",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation sur les systèmes domotiques et bâtiments communicants."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit Privé",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Une formation juridique complète axée sur les règles encadrant les relations entre personnes privées : individus, entreprises, associations, etc."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit administratif",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation sur l’organisation et la gestion des services publics."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit administratif et contentieux",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Programme en droit administratif et procédures contentieuses."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit bancaire et financier",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation approfondie en droit bancaire, financier et assurance."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit constitutionnel",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Études approfondies sur les constitutions et régimes politiques."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit constitutionnel approfondi",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation approfondie sur le droit constitutionnel et ses applications."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit de la propriété intellectuelle",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Spécialisation en droit de la propriété intellectuelle et innovation."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit de l’urbanisme, de la construction et de l’immobilier",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Études avancées en droit de l’urbanisme, construction et immobilier."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit de l’économie numérique",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Master sur les aspects juridiques liés à l’économie numérique."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit des activités maritimes",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Master en droit maritime et régulation des activités navales."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit des affaires et fiscalité",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Spécialisation en droit des affaires et régimes fiscaux."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit des contrats publics",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Études spécialisées sur le droit et la gestion des contrats publics."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit des nouvelles technologies",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Master axé sur les enjeux juridiques des technologies numériques et de l’IA."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit des relations de travail dans l'entreprise",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Master sur le droit du travail et les relations professionnelles."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit des sociétés et des entreprises",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Études avancées sur le droit des sociétés et des entreprises."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit des transports",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Programme centré sur le droit des transports terrestres, aériens et maritimes."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit du commerce électronique",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Programme spécialisé en droit du commerce en ligne et e-commerce."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit général",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Licence généraliste couvrant les différents domaines du droit."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit immobilier et gestion foncière",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Master centré sur le droit immobilier et la gestion foncière."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit notarial",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation avancée en droit notarial et gestion patrimoniale."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit patrimonial de la famille",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Master spécialisé en droit patrimonial et des régimes familiaux."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit privé comparé",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Programme comparatif sur les systèmes de droit privé."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit privé fondamental",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Master complet en droit privé fondamental et civil."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit public général",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation complète sur le droit public général et institutions."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit pénal et carrières judiciaires",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation approfondie en droit pénal et carrières judiciaires."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit pénal et sciences criminelles",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Master spécialisé en droit pénal et sciences criminelles."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droit économique",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Programme centré sur les aspects juridiques de l’économie."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Droits de l’Homme",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation sur la protection et la promotion des droits fondamentaux."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Electricité - Installation domestique",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Cours sur les installations électriques résidentielles et normes de sécurité."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Electricité - Installation industrielle",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation en installation et maintenance électrique industrielle."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Electromécanique",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Programme en maintenance et gestion des systèmes électromécaniques."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Electronique et Automatique / Électronique, Énergie Électrique, Automatique EEA",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Former des experts dans les domaines de l'électronique, de l'énergie électrique et de l'automatique."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Enveloppe du Bâtiment : Façade et Étanchéité",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "BTS axé sur l’enveloppe du bâtiment et l’étanchéité des façades."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Froid, Climatisation et Plomberie",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation en froid industriel, climatisation et plomberie."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Gestion Tourisme",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "BTS axé sur la gestion et le développement du secteur touristique."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Gestion des collectivités territoriales",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation en gestion juridique et administrative des collectivités territoriales."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Gouvernance et politiques publiques",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Programme sur la gouvernance et l’élaboration des politiques publiques."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Gouvernance internationale",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Programme sur la gouvernance mondiale et les organisations internationales."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Génie Logiciel",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Un master en Génie Logiciel forme des cadres supérieurs capables de concevoir, développer, déployer et maintenir des systèmes logiciels complexes"
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Génie civil : Bâtiment et travaux publics",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Former des professionnels capables de concevoir, construire et gérer des ouvrages dans les domaines du bâtiment et des infrastructures."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Génie civil : Géométrie et topographie",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation en géométrie appliquée, instruments topographiques, cartographie."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Génie civil : Hydraulique et assainissement",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Former des ingénieurs pour les services de l’eau, ouvrages hydrauliques et assainissement."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Génie logiciel",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation complète en génie logiciel et programmation."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Génie logiciel",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation spécialisée dans la conception, le développement, la maintenance et la gestion de logiciels performants et sécurisés adaptés aux besoins de l’industrie et du numérique."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Génie Électrique",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "BTS en génie électrique et systèmes énergétiques."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Génie Électrique et Informatique Industrielle",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Programme spécialisé en génie électrique et informatique industrielle."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Génie électrique et informatique industrielle",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Ce master forme des ingénieurs specialisés développer et gérer des systèmes électroniques, électrotechniques et informatiques dans un contexte industriel."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Géologie",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "La licence en géologie forme des spécialistes capables d’analyser la structure, la composition et l’évolution de la Terre, avec des applications en ressources naturelles, environnement et génie civil."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Géomètre et Topographe",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation en topographie et techniques de mesure géospatiale."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Horticulture",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Programme en production horticole et techniques culturales."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Industrie agroalimentaire",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation spécialisée dans les procédés de transformation agroalimentaire."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Informatique",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation de base en informatique pour maîtriser les langages de programmation, les systèmes informatiques, les bases de données et les méthodes de conception de logiciels."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Intelligence Artificielle",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Cursus en informatique avancée et technologies émergentes."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Intelligence artificielle",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Une formation innovante axée sur les fondements mathématiques, informatiques et algorithmiques de l’intelligence artificielle, avec des applications concrètes en data science, robotique, vision par ordinateur, NLP, etc."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Interprétation de conférences",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Spécialisation en interprétation simultanée et consécutive."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Interprétation de conférences",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Spécialisation en interprétation simultanée et consécutive."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Interprétation et traduction",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation en traduction et interprétation professionnelle."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Interprétation et traduction",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation approfondie en traduction et interprétation."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Juriste conformité – Compliance officer",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Master spécialisé pour les juristes conformité et compliance officers."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Juriste et conseil d’entreprise",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation pour juristes d’entreprise et conseillers juridiques."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Justice, procès et procédures",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Études approfondies sur la justice, les procès et les procédures."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "LEA / Économie - Gestion",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Combinaison de langues étrangères et d’économie-gestion."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Langues étrangères appliquées",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Enseignement de deux langues étrangères appliquées aux métiers."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Langues étrangères appliquées",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Études en langues appliquées au commerce et aux relations internationales."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Langues étrangères appliquées (LEA) / Économie - Gestion",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Études de langues étrangères appliquées à l’économie et à la gestion."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Langues étrangères appliquées - Tourisme",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation orientée vers le tourisme et la communication interculturelle."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Lettres modernes",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Approfondissement en littérature, linguistique et critique des lettres modernes."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Licence droit public",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "La Licence Droit Public est une formation Bac+3 qui porte sur l’étude du droit applicable à l’État, aux collectivités territoriales, aux administrations et aux institutions internationales."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Licence en Droit international",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Licence orientée vers le droit des relations internationales."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Licence Études anglaises",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Une formation pluridisciplinaire axée sur la langue, la littérature, la civilisation, et la traduction en anglais."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Machine et Équipement Agricole",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Programme sur l’utilisation et la maintenance des machines agricoles."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Management en hôtellerie-Restauration",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "BTS en management hôtelier et restauration."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Marketing",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation en stratégies marketing et analyse de marché."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Marketing Digital",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Programme spécialisé en marketing digital et communication en ligne."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Marketing et Action Commerciale",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "BTS en techniques de vente et gestion commerciale."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Mathématiques",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Une formation fondamentale et appliquée en mathématiques, préparant aux métiers de l’enseignement, de la recherche ou des domaines techniques nécessitant de solides compétences en modélisation et analyse quantitative."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Métiers de l’Audiovisuel",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Programme en techniques audiovisuelles et production multimédia."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Physique-Chimie",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Programme intégrant la physique et la chimie dans une approche complémentaire."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Productions Animales",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation dédiée à l’élevage et la gestion des productions animales."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Productions Végétales",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Programme spécialisé en cultures végétales et agriculture durable."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Professions immobilières",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation en gestion et transactions immobilières."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Relations internationales",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation spécialisée dans les relations internationales et la diplomatie."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Sciences politiques",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Licence centrée sur l’étude des systèmes politiques et de la gouvernance."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Sciences politiques",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation complète en sciences politiques contemporaines."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Secrétaire médical",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "BTS en assistance et gestion médicale."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Secrétariat bureautique",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation aux outils bureautiques et gestion administrative."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Sociologie politique",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Master en sociologie politique et analyse des systèmes politiques."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Systèmes Numériques",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "BTS spécialisé dans les systèmes numériques et leurs applications."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Sécurité et Défense",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Licence sur la sécurité intérieure, la défense et les politiques de sûreté."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Sécurité internationale et défense",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Master spécialisé en sécurité internationale et politiques de défense."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Technico-commercial",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation en gestion technico-commerciale et négociation."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Travaux Publics",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Programme spécialisé en conception et réalisation de travaux publics."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Économie politique internationale",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Études approfondies en économie politique internationale et relations économiques."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Électronique",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "BTS en électronique et conception de systèmes électroniques."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Électronique Industrielle",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation spécialisée en électronique industrielle appliquée."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Électrotechnique",
+        "niveau": "Professionnelle",
+        "diplome": "BTS",
+        "cout":"1 100 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Programme axé sur l’électrotechnique et la conversion d’énergie."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Études anglaises",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Approfondissement des connaissances linguistiques et culturelles en anglais."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Études arabes",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation en communicÉtudes approfondies de la langue, littérature et civilisation arabes.\nation adaptée au monde de l’entreprise."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Études arabes",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Programme de haut niveau en langue et culture arabes."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Études chinoises",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Apprentissage intensif de la langue chinoise et de sa culture."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Études chinoises",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation spécialisée en langue et civilisation chinoises."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Études espagnoles",
+        "niveau": "Universitaire",
+        "diplome": "Licence",
+        "cout":"1 200 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Formation complète en langue espagnole et civilisation hispanique."
+    },
+    {
+       "ecole": "Universite du Sahel",
+        "filiere": "Études espagnoles",
+        "niveau": "Universitaire",
+        "diplome": "Master",
+        "cout":"1 300 000",
+        "contact": "contact@sahel.education",
+        "adresse": "33, Rue MZ-198 Mermoz, Dakar, Senegal",
+        "description": "Études avancées en langue, littérature et civilisation espagnoles."
+    }
+]

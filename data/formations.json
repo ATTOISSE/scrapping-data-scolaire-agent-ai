@@ -1,0 +1,1192 @@
+[
+  {
+    "ecole": "Université Cheikh Anta Diop (UCAD)",
+    "filiere": "Médecine",
+    "diplome": "Licence",
+    "type": "Université Cheikh Anta Diop (UCAD)",
+    "etat_cours": "Public",
+    "localisation": "1 ans",
+    "mode_paiment": "Initiale",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Cheikh Anta Diop (UCAD)",
+    "filiere": "Biologie, Chimie et Géosciences - SVT",
+    "diplome": "Licence",
+    "type": "Université Cheikh Anta Diop (UCAD)",
+    "etat_cours": "Dakar",
+    "localisation": "Public",
+    "mode_paiment": "Initiale",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Cheikh Anta Diop (UCAD)",
+    "filiere": "Informatique",
+    "diplome": "Licence",
+    "type": "Université Cheikh Anta Diop (UCAD)",
+    "etat_cours": "Dakar",
+    "localisation": "Public",
+    "mode_paiment": "non payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "ECOLE DES HAUTES ETUDES POLYTECHNIQUES DE DAKAR",
+    "filiere": "Transport Logistique",
+    "diplome": "Certificat",
+    "type": "ECOLE DES HAUTES ETUDES POLYTECHNIQUES DE DAKAR",
+    "etat_cours": "Présentielle",
+    "localisation": "Dakar",
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": "INSTITUT PRIVÉE DE FORMATION ET DE RECHERCHES MÉDICALES(IPFORMED)",
+    "filiere": "Pharmacie",
+    "diplome": "Master",
+    "type": "INSTITUT PRIVÉE DE FORMATION ET DE RECHERCHES MÉDICALES(IPFORMED)",
+    "etat_cours": "Présentielle",
+    "localisation": "Dakar",
+    "mode_paiment": "payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Iba Der THIAM de Thies",
+    "filiere": "Génie Civil",
+    "diplome": "Licence",
+    "type": "Université Iba Der THIAM de Thies",
+    "etat_cours": "Thies",
+    "localisation": "Public",
+    "mode_paiment": "non payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "AFI - L'Université de l'Entreprise",
+    "filiere": "Gestion des Ressources Humaines",
+    "diplome": "Master Professionnel",
+    "type": "AFI - L'Université de l'Entreprise",
+    "etat_cours": "Présentielle",
+    "localisation": "Dakar",
+    "mode_paiment": "payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "INSTITUT PRIVÉ AFRICAIN EN INFORMATIQUE ET MANAGEMENT (IPAIM)",
+    "filiere": "commerce international",
+    "diplome": "Master Professionnel",
+    "type": "INSTITUT PRIVÉ AFRICAIN EN INFORMATIQUE ET MANAGEMENT (IPAIM)",
+    "etat_cours": "Présentielle",
+    "localisation": "Thies",
+    "mode_paiment": "Initiale",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Cheikh Anta Diop (UCAD)",
+    "filiere": "Psychologie",
+    "diplome": "Licence",
+    "type": "Université Cheikh Anta Diop (UCAD)",
+    "etat_cours": "Dakar",
+    "localisation": "Public",
+    "mode_paiment": "non payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Cheikh Anta Diop (UCAD)",
+    "filiere": "Mathématique, Physique Informatique",
+    "diplome": "Licence",
+    "type": "Université Cheikh Anta Diop (UCAD)",
+    "etat_cours": "Dakar",
+    "localisation": "Public",
+    "mode_paiment": "non payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "INSTITUT SUPERIEUR DE LA QUALITE TOTALE(ISQT)",
+    "filiere": "Qualité, Hygiène, Sécurité, Environnement",
+    "diplome": "Licence Professionnelle",
+    "type": "INSTITUT SUPERIEUR DE LA QUALITE TOTALE(ISQT)",
+    "etat_cours": "Présentielle",
+    "localisation": "Dakar",
+    "mode_paiment": "payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Groupe Supdeco Dakar - Ecole de commerce",
+    "filiere": "Génie logiciel",
+    "diplome": "Licence",
+    "type": "Groupe Supdeco Dakar - Ecole de commerce",
+    "etat_cours": "Dakar",
+    "localisation": "Privé",
+    "mode_paiment": "Initiale",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Iba Der THIAM de Thies",
+    "filiere": "Physique et Chimie",
+    "diplome": "Licence",
+    "type": "Université Iba Der THIAM de Thies",
+    "etat_cours": "Thies",
+    "localisation": "Public",
+    "mode_paiment": "non payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Amadou Mahtar MBOW",
+    "filiere": "Sciences économiques et de gestion",
+    "diplome": "Licence",
+    "type": "Université Amadou Mahtar MBOW",
+    "etat_cours": "Dakar",
+    "localisation": "Public",
+    "mode_paiment": "Initiale",
+    "source": "formations"
+  },
+  {
+    "ecole": "École du Code Sonatel Academy (ECSA)",
+    "filiere": "Référent Digital",
+    "diplome": "Certificat",
+    "type": "École du Code Sonatel Academy (ECSA)",
+    "etat_cours": "Public",
+    "localisation": "1 ans",
+    "mode_paiment": "non payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Numérique Cheikh Hamidou KANE",
+    "filiere": "Droit et Informatique-LEGALTECH",
+    "diplome": "Licence",
+    "type": "Université Numérique Cheikh Hamidou KANE",
+    "etat_cours": "Dakar",
+    "localisation": "Public",
+    "mode_paiment": "non payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "École Supérieure d'Electricité du Bâtiment et des Travaux publics",
+    "filiere": "Informatique de Gestion",
+    "diplome": "Brevet de Technicien (BT)",
+    "type": "École Supérieure d'Electricité du Bâtiment et des Travaux publics",
+    "etat_cours": "Dakar",
+    "localisation": "Privé",
+    "mode_paiment": "payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Cheikh Anta Diop (UCAD)",
+    "filiere": "Biotechnologie",
+    "diplome": "Master",
+    "type": "Université Cheikh Anta Diop (UCAD)",
+    "etat_cours": "Dakar",
+    "localisation": "Public",
+    "mode_paiment": "Initiale",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Cheikh Anta Diop (UCAD)",
+    "filiere": "Sociologie",
+    "diplome": "Licence",
+    "type": "Université Cheikh Anta Diop (UCAD)",
+    "etat_cours": "Dakar",
+    "localisation": "Public",
+    "mode_paiment": "non payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Ecole Supérieure de Management Stratégique",
+    "filiere": "Comptabilité Gestion",
+    "diplome": "Licence Professionnelle",
+    "type": "Ecole Supérieure de Management Stratégique",
+    "etat_cours": "Présentielle",
+    "localisation": "Dakar",
+    "mode_paiment": "payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Cheikh Anta Diop (UCAD)",
+    "filiere": "Biologie, Chimie GéoSciences",
+    "diplome": "Licence",
+    "type": "Université Cheikh Anta Diop (UCAD)",
+    "etat_cours": "Dakar",
+    "localisation": "Public",
+    "mode_paiment": "non payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Institut Supérieur de Formation en Management Ingénierie et Technologie (MIT CFPIA)",
+    "filiere": "Marketing et Communication",
+    "diplome": "Licence",
+    "type": "Institut Supérieur de Formation en Management Ingénierie et Technologie (MIT CFPIA)",
+    "etat_cours": "Présentielle",
+    "localisation": "Dakar",
+    "mode_paiment": "payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "ECOLE DES HAUTES ETUDES POLYTECHNIQUES DE DAKAR",
+    "filiere": "Marketing Communication",
+    "diplome": "Licence Professionnelle",
+    "type": "ECOLE DES HAUTES ETUDES POLYTECHNIQUES DE DAKAR",
+    "etat_cours": "Présentielle",
+    "localisation": "Dakar",
+    "mode_paiment": "payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Finama Business School",
+    "filiere": "Banque - Assurance - Finance",
+    "diplome": "Licence Professionnelle",
+    "type": "Finama Business School",
+    "etat_cours": "Présentielle",
+    "localisation": "Dakar",
+    "mode_paiment": "payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Iba Der THIAM de Thies",
+    "filiere": "Qualité, Hygiène, Sécurité et Environnement",
+    "diplome": "Licence",
+    "type": "Université Iba Der THIAM de Thies",
+    "etat_cours": "Thies",
+    "localisation": "Public",
+    "mode_paiment": "non payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Cheikh Anta Diop (UCAD)",
+    "filiere": "Physique Chimie Science de la Matière",
+    "diplome": "Licence",
+    "type": "Université Cheikh Anta Diop (UCAD)",
+    "etat_cours": "Dakar",
+    "localisation": "Public",
+    "mode_paiment": "non payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Cheikh Anta Diop (UCAD)",
+    "filiere": "Agronomie",
+    "diplome": "Master",
+    "type": "Université Cheikh Anta Diop (UCAD)",
+    "etat_cours": "Dakar",
+    "localisation": "Public",
+    "mode_paiment": "Initiale",
+    "source": "formations"
+  },
+  {
+    "ecole": "INSTITUT POLYTECHNIQUE DE DAKAR/THOMAS SANKARA(IPD)",
+    "filiere": "Administration et Gestion des Entreprises",
+    "diplome": "Master Professionnel",
+    "type": "INSTITUT POLYTECHNIQUE DE DAKAR/THOMAS SANKARA(IPD)",
+    "etat_cours": "Présentielle",
+    "localisation": "Dakar",
+    "mode_paiment": "Initiale",
+    "source": "formations"
+  },
+  {
+    "ecole": "ECOLE SUPÉRIEURE DE MANAGEMENT DE PROJET",
+    "filiere": "Marketing",
+    "diplome": "Brevet de Technicien Supérieur (BTS)",
+    "type": "ECOLE SUPÉRIEURE DE MANAGEMENT DE PROJET",
+    "etat_cours": "Présentielle",
+    "localisation": "Dakar",
+    "mode_paiment": "payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Cheikh Anta Diop (UCAD)",
+    "filiere": "Sciences Juridiques",
+    "diplome": "Licence",
+    "type": "Université Cheikh Anta Diop (UCAD)",
+    "etat_cours": "Dakar",
+    "localisation": "Public",
+    "mode_paiment": "non payante",
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Assane Seck de Ziguinchor",
+    "filiere": "Droit des Affaires",
+    "diplome": "Licence",
+    "type": "Université Assane Seck de Ziguinchor",
+    "etat_cours": "Présentielle",
+    "localisation": "Ziguinchor",
+    "mode_paiment": "non payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "ECOLE DES HAUTES ETUDES POLYTECHNIQUES DE DAKAR",
+    "filiere": "Banque Finance Assurance",
+    "diplome": "Brevet de Technicien Supérieur (BTS)",
+    "type": "ECOLE DES HAUTES ETUDES POLYTECHNIQUES DE DAKAR",
+    "etat_cours": "Présentielle",
+    "localisation": "Dakar",
+    "mode_paiment": "payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "École Supérieure de Technologie et de Management",
+    "filiere": "Ingénierie Financière",
+    "diplome": "Master",
+    "type": "École Supérieure de Technologie et de Management",
+    "etat_cours": "Dakar",
+    "localisation": "Privé",
+    "mode_paiment": "payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Institut de Management et de Communication (IMC)",
+    "filiere": "Communication",
+    "diplome": "Licence Professionnelle",
+    "type": "Institut de Management et de Communication (IMC)",
+    "etat_cours": "Présentielle",
+    "localisation": "Dakar",
+    "mode_paiment": "payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "UNIVERSAT - UNIVERSITÉ DE L’ATLANTIQUE",
+    "filiere": "Génie Informatique",
+    "diplome": "Licence Professionnelle",
+    "type": "UNIVERSAT - UNIVERSITÉ DE L’ATLANTIQUE",
+    "etat_cours": "Privé",
+    "localisation": "3 ans",
+    "mode_paiment": "Initiale",
+    "source": "formations"
+  },
+  {
+    "ecole": "École Supérieure de Technologie et de Management",
+    "filiere": "Finance - Comptabilité",
+    "diplome": "Master",
+    "type": "École Supérieure de Technologie et de Management",
+    "etat_cours": "Dakar",
+    "localisation": "Privé",
+    "mode_paiment": "payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Institut Supérieur de Management",
+    "filiere": "Administration Publique",
+    "diplome": "Master Professionnel",
+    "type": "Institut Supérieur de Management",
+    "etat_cours": "Dakar",
+    "localisation": "Privé",
+    "mode_paiment": "payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Alioune Diop de Bambey (UADB)",
+    "filiere": "Santé Communautaire",
+    "diplome": "Licence",
+    "type": "Université Alioune Diop de Bambey (UADB)",
+    "etat_cours": "Diourbel",
+    "localisation": "Public",
+    "mode_paiment": "non payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Institut de Management et de Communication (IMC)",
+    "filiere": "Journalisme",
+    "diplome": "Licence Professionnelle",
+    "type": "Institut de Management et de Communication (IMC)",
+    "etat_cours": "Présentielle",
+    "localisation": "Dakar",
+    "mode_paiment": "payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Cheikh Anta Diop (UCAD)",
+    "filiere": "Espagnol",
+    "diplome": "Licence",
+    "type": "Université Cheikh Anta Diop (UCAD)",
+    "etat_cours": "Dakar",
+    "localisation": "Public",
+    "mode_paiment": "non payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Numérique Cheikh Hamidou KANE",
+    "filiere": "Sciences de l'Education",
+    "diplome": "Licence",
+    "type": "Université Numérique Cheikh Hamidou KANE",
+    "etat_cours": "Dakar",
+    "localisation": "Public",
+    "mode_paiment": "non payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "AFI - L'Université de l'Entreprise",
+    "filiere": "Système, Réseau et Télécommunication",
+    "diplome": "Master Professionnel",
+    "type": "AFI - L'Université de l'Entreprise",
+    "etat_cours": "Présentielle",
+    "localisation": "Dakar",
+    "mode_paiment": "payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Cheikh Anta Diop (UCAD)",
+    "filiere": "Ingénierie Mathématique et Numérique",
+    "diplome": "Master",
+    "type": "Université Cheikh Anta Diop (UCAD)",
+    "etat_cours": "Dakar",
+    "localisation": "Public",
+    "mode_paiment": "Initiale",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Cheikh Anta Diop (UCAD)",
+    "filiere": "Ingénierie Statistique Economique et Financière",
+    "diplome": "Master",
+    "type": "Université Cheikh Anta Diop (UCAD)",
+    "etat_cours": "Dakar",
+    "localisation": "Public",
+    "mode_paiment": "Initiale",
+    "source": "formations"
+  },
+  {
+    "ecole": "École du Code Sonatel Academy (ECSA)",
+    "filiere": "Développeur Data",
+    "diplome": "Certificat",
+    "type": "École du Code Sonatel Academy (ECSA)",
+    "etat_cours": "Public",
+    "localisation": "1 ans",
+    "mode_paiment": "non payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Centre Européen de Formation en Énergie Renouvelable",
+    "filiere": "Génie Mecanique",
+    "diplome": "Certificat",
+    "type": "Centre Européen de Formation en Énergie Renouvelable",
+    "etat_cours": "Dakar",
+    "localisation": "Privé",
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": "ISEP Amadou Trawaré de Diamniadio",
+    "filiere": "Electromécanique Automobile",
+    "diplome": "Brevet de Technicien Supérieur (BTS)",
+    "type": "ISEP Amadou Trawaré de Diamniadio",
+    "etat_cours": "Dakar",
+    "localisation": "Public",
+    "mode_paiment": "Initiale",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Cheikh Anta Diop (UCAD)",
+    "filiere": "Sciences politiques",
+    "diplome": "Licence",
+    "type": "Université Cheikh Anta Diop (UCAD)",
+    "etat_cours": "Dakar",
+    "localisation": "Public",
+    "mode_paiment": "non payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Iba Der THIAM de Thies",
+    "filiere": "Géomatique",
+    "diplome": "Licence",
+    "type": "Université Iba Der THIAM de Thies",
+    "etat_cours": "Thies",
+    "localisation": "Public",
+    "mode_paiment": "non payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université du Sine Saloum El Hadj Ibrahima NIASS",
+    "filiere": "Hôtellerie, Restauration et Gastronomie",
+    "diplome": "Licence",
+    "type": "Université du Sine Saloum El Hadj Ibrahima NIASS",
+    "etat_cours": "Kaolack",
+    "localisation": "Public",
+    "mode_paiment": "non payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "École Supérieure d'Electricité du Bâtiment et des Travaux publics",
+    "filiere": "Mines - Géologie et Pétrole",
+    "diplome": "Licence Professionnelle",
+    "type": "École Supérieure d'Electricité du Bâtiment et des Travaux publics",
+    "etat_cours": "Dakar",
+    "localisation": "Privé",
+    "mode_paiment": "payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "IUP SANTÉ-INSTITUT UNIVERSITAIRE PROFESSIONNELLE EN SANTÉ",
+    "filiere": "Sciences Infirmières et Obstétricales",
+    "diplome": "Licence Professionnelle",
+    "type": "IUP SANTÉ-INSTITUT UNIVERSITAIRE PROFESSIONNELLE EN SANTÉ",
+    "etat_cours": "Présentielle",
+    "localisation": "Dakar",
+    "mode_paiment": "Initiale",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université du Sahel",
+    "filiere": "Droit des Affaires et Fiscalité",
+    "diplome": "Master",
+    "type": "Université du Sahel",
+    "etat_cours": "Présentielle",
+    "localisation": "Dakar",
+    "mode_paiment": "Initiale",
+    "source": "formations"
+  },
+  {
+    "ecole": "ISEP Amadou Trawaré de Diamniadio",
+    "filiere": "Froid et Climatisation Automobile et Industriel",
+    "diplome": "Brevet de Technicien Supérieur (BTS)",
+    "type": "ISEP Amadou Trawaré de Diamniadio",
+    "etat_cours": "Dakar",
+    "localisation": "Public",
+    "mode_paiment": "Initiale",
+    "source": "formations"
+  },
+  {
+    "ecole": "École du Code Sonatel Academy (ECSA)",
+    "filiere": "Développeur Web / Mobile",
+    "diplome": "Certificat",
+    "type": "École du Code Sonatel Academy (ECSA)",
+    "etat_cours": "Public",
+    "localisation": "1 ans",
+    "mode_paiment": "non payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "École du Code Sonatel Academy (ECSA)",
+    "filiere": "Assistanat Digital (Hackeuse)",
+    "diplome": "Certificat",
+    "type": "École du Code Sonatel Academy (ECSA)",
+    "etat_cours": "Public",
+    "localisation": "1 ans",
+    "mode_paiment": "non payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Cheikh Anta Diop (UCAD)",
+    "filiere": "Sciences Économiques et Gestion",
+    "diplome": "Licence",
+    "type": "Université Cheikh Anta Diop (UCAD)",
+    "etat_cours": "Dakar",
+    "localisation": "Public",
+    "mode_paiment": "non payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Université Alioune Diop de Bambey (UADB)",
+    "filiere": "INGENIERIE JURIDIQUE",
+    "diplome": "Licence",
+    "type": "Université Alioune Diop de Bambey (UADB)",
+    "etat_cours": "Diourbel",
+    "localisation": "Public",
+    "mode_paiment": "non payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Finama Business School",
+    "filiere": "Finance",
+    "diplome": "Master",
+    "type": "Finama Business School",
+    "etat_cours": "Présentielle",
+    "localisation": "Dakar",
+    "mode_paiment": "payante",
+    "source": "formations"
+  },
+  {
+    "ecole": "Institut Supérieur d'Informatique",
+    "filiere": "Réseaux & Télécommunications",
+    "diplome": "Licence Professionnelle",
+    "type": "Institut Supérieur d'Informatique",
+    "etat_cours": "Présentielle",
+    "localisation": "Dakar",
+    "mode_paiment": "Initiale",
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  },
+  {
+    "ecole": null,
+    "filiere": null,
+    "diplome": null,
+    "type": null,
+    "etat_cours": null,
+    "localisation": null,
+    "mode_paiment": null,
+    "source": "formations"
+  }
+]

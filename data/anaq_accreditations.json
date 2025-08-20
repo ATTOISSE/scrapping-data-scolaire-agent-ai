@@ -1,0 +1,2502 @@
+[
+  {
+    "nom": "IUP SANTÉ-Professional University Institute of Health",
+    "type": "Private",
+    "diplome": "Bachelor of Science in Nursing and Obstetrics (LSIO): “nursing” option",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Health Sciences"
+    
+  },
+  {
+    "nom": "IUP SANTÉ-Professional University Institute of Health",
+    "type": "Private",
+    "diplome": "Bachelor of Nursing and Obstetric Sciences (LSIO): “midwife” option",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Health Sciences"
+    
+  },
+  {
+    "nom": "UCAO ISCG-Saint Michel Higher Institute of Management of UCAO",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Accounting and Finance",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "EMIA Dakar",
+    "type": "Private",
+    "diplome": "Bachelor's degree in Agricultural Sciences, animal and plant production option",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Agricultural Sciences"
+    
+  },
+  {
+    "nom": "IAM-African Institute of Management",
+    "type": "Private",
+    "diplome": "Master's in Banking and Financial Engineering",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "BEM-Bordeaux Management School",
+    "type": "Private",
+    "diplome": "Executive Master in Finance",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ESUP Dakar - Higher School of Commerce and Management",
+    "type": "Private",
+    "diplome": "Professional License in International Trade",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "IPG/ISTI-Private Institute of Management/Higher Institute of Industrial Technologies",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Human Resources",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "IAM-African Institute of Management",
+    "type": "Private",
+    "diplome": "Master in Communication and Digital Business",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Education and Training Sciences"
+    
+  },
+  {
+    "nom": "ESGE-Higher School of Engineering",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Civil Engineering",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "IAM-African Institute of Management",
+    "type": "Private",
+    "diplome": "Master in Human Capital Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "BEM-Bordeaux Management School",
+    "type": "Private",
+    "diplome": "Executive Master in Human Resources Management and Skills Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "HEPO-School of Advanced Polytechnic Studies of Dakar",
+    "type": "Private",
+    "diplome": "Professional License in Banking, Finance, and Insurance",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "IPFORMED - Private Institute for Medical Training and Research of Dakar",
+    "type": "Private",
+    "diplome": "State Diploma of Doctor of Medicine",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Health Sciences"
+    
+  },
+  {
+    "nom": "ESUP Dakar - Higher School of Commerce and Management",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Accounting and Management",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "IPD Thomas Sankara-Polytechnic Institute of Dakar",
+    "type": "Private",
+    "diplome": "Master in Financial and Tax Accounting Audit",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ISEAT - Higher Institute of Business Administration of Thiès",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Accounting and Finance",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Thies",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "IPJI-Institute of Legal and Real Estate Professions",
+    "type": "Private",
+    "diplome": "Real Estate Law Degree",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "ISDD-Higher Institute of Law of Dakar",
+    "type": "Private",
+    "diplome": "Master's in Public Law",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "AKADEMIA - School of Law and Political Science (Akademia Dakar)",
+    "type": "Private",
+    "diplome": "Degree in public and territorial administration",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "IAM-African Institute of Management",
+    "type": "Private",
+    "diplome": "Bachelor's degree in Business Administration",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ISF - Higher Institute of Finance",
+    "type": "Private",
+    "diplome": "Bachelor's degree in Management, option: Public Finance and Accounting",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ISF - Higher Institute of Finance",
+    "type": "Private",
+    "diplome": "Master in Public Finance and Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "UADB-Alioune DIOP University of Bambey",
+    "type": "Audience",
+    "diplome": "Bachelor's Degree in Electronic Commerce and Cybersecurity Law",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Diourbel (Bambey)",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UAM-Amadou Mahtar MBOW University",
+    "type": "Audience",
+    "diplome": "Mining and Geology Degree",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UAM-Amadou Mahtar MBOW University",
+    "type": "Audience",
+    "diplome": "Professional degree in Infrastructure and Civil Engineering",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UAM-Amadou Mahtar MBOW University",
+    "type": "Audience",
+    "diplome": "Finance Accounting Degree",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "UAM-Amadou Mahtar MBOW University",
+    "type": "Audience",
+    "diplome": "Professional degree in Infrastructure and Civil Engineering",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UAM-Amadou Mahtar MBOW University",
+    "type": "Audience",
+    "diplome": "Urban Planning and Development License",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Human and Social Sciences"
+    
+  },
+  {
+    "nom": "UCAD-Cheikh Anta Diop University",
+    "type": "Audience",
+    "diplome": "Specialized Studies Diploma (DES) in Ophthalmology from the Faculty of Medicine, Pharmacy and Odontostomatology (FMPO)",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Health Sciences"
+    
+  },
+  {
+    "nom": "ISM-Higher Institute of Management",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2021",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "Sup Info",
+    "type": "Private",
+    "diplome": "Bachelor's degree in logistics transport",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "CTD-Trainmar Center of Dakar",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Transport Logistics",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "UCAO ISCG-Saint Michel Higher Institute of Management of UCAO",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in International Trade and Commerce",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "NIIT-National Institute of Information Technology",
+    "type": "Private",
+    "diplome": "Professional degree in Computer Science, option: network administration (LPIAR)",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "ISCG-UCAO-Catholic Higher Institute of Management Mgr Maixent Coly of Ziguinchor",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Business Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ISI Dakar-Higher Institute of Computer Science",
+    "type": "Private",
+    "diplome": "Professional Master in Telecommunications Networks",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "FBS-FINAMA Business School",
+    "type": "Private",
+    "diplome": "Professional License in Banking, Insurance, Finance",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ESUP Dakar - Higher School of Commerce and Management",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Project Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ESUP Dakar - Higher School of Commerce and Management",
+    "type": "Private",
+    "diplome": "Degree in Business Law and Taxation",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "ESUP Dakar - Higher School of Commerce and Management",
+    "type": "Private",
+    "diplome": "Master in Human Resources Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ESUP Dakar - Higher School of Commerce and Management",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Human Resources Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ESUP Dakar - Higher School of Commerce and Management",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Communication",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Human and Social Sciences"
+    
+  },
+  {
+    "nom": "IPG/ISTI-Private Institute of Management/Higher Institute of Industrial Technologies",
+    "type": "Private",
+    "diplome": "Bachelor's degree in Civil Engineering",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UNIS-University of the Sahel",
+    "type": "Private",
+    "diplome": "Master's in International Relations",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "IAM-African Institute of Management",
+    "type": "Private",
+    "diplome": "Master in Supply Chain Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "NIIT-National Institute of Information Technology",
+    "type": "Private",
+    "diplome": "Software Engineering Degree",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "IFAA-Institute of Business Administration Training",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Accounting and Management",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "EUROMED University of Dakar",
+    "type": "Private",
+    "diplome": "State Diploma of Doctor of Pharmacy",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Health Sciences"
+    
+  },
+  {
+    "nom": "IMEM-Institute of Environmental and Metrology Professions",
+    "type": "Private",
+    "diplome": "Quality, Safety, Environment License",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "IMEM-Institute of Environmental and Metrology Professions",
+    "type": "Private",
+    "diplome": "Bachelor's degree in Physical Measurements",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "EMIA Dakar",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Public Governance and Development",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "UNIS-University of the Sahel",
+    "type": "Private",
+    "diplome": "Master's in Business Law and Taxation",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "UNIS-University of the Sahel",
+    "type": "Private",
+    "diplome": "Master in Public Administration",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "UNIS-University of the Sahel",
+    "type": "Private",
+    "diplome": "Master's Degree in Maritime Law",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "UNIS-University of the Sahel",
+    "type": "Private",
+    "diplome": "Bachelor's degree in economics",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "HEPO-School of Advanced Polytechnic Studies of Dakar",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Transport Logistics",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "AKADEMIA - School of Law and Political Science (Akademia Dakar)",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Business Law",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "AFI-EU-The University of Business",
+    "type": "Private",
+    "diplome": "Master in Human Resources Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "AFI-EU-The University of Business",
+    "type": "Private",
+    "diplome": "Master in Business Management and Strategy",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "UDB- Dakar Bourguiba University",
+    "type": "Private",
+    "diplome": "Master in Maritime Law",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "UDB- Dakar Bourguiba University",
+    "type": "Private",
+    "diplome": "Banking Insurance Finance License",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "IAM-African Institute of Management",
+    "type": "Private",
+    "diplome": "Business Law Degree",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "ISF - Higher Institute of Finance",
+    "type": "Private",
+    "diplome": "Bachelor's degree in Applied Mathematics, option: Finance – Insurance",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UGB-Gaston Berger University of Saint-Louis",
+    "type": "Audience",
+    "diplome": "Diploma in Civil Engineering Design from the Polytechnic Institute of Saint-Louis (IPSL)",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Saint-Louis",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UAM-Amadou Mahtar MBOW University",
+    "type": "Audience",
+    "diplome": "Degree in Electronics and Telecommunications, Ecole Supérieure Polytech-Diamniadio (ESPD)",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UAM-Amadou Mahtar MBOW University",
+    "type": "Audience",
+    "diplome": "Degree in Process Engineering from the École Supérieure Polytech Diamniadio (ESPD)",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UAM-Amadou Mahtar MBOW University",
+    "type": "Audience",
+    "diplome": "Bachelor's degree in Organizational Management from the École Supérieure Polytech Diamniadio (ESPD)",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "UAM-Amadou Mahtar MBOW University",
+    "type": "Audience",
+    "diplome": "Bachelor's degree in Computer Engineering from the École Supérieure Polytech Diamniadio (ESPD)",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UAM-Amadou Mahtar MBOW University",
+    "type": "Audience",
+    "diplome": "Professional License in Hydraulics and Sanitation from the École Supérieure Polytech Diamniadio (ESPD)",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Human and Social Sciences"
+    
+  },
+  {
+    "nom": "UCAD-Cheikh Anta Diop University",
+    "type": "Audience",
+    "diplome": "Professional degree in biological sciences, specializing in analytical and experimental biology from the Faculty of Medicine, Pharmacy and Odonto-stomatology (FMPO)",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Health Sciences"
+    
+  },
+  {
+    "nom": "UCAD-Cheikh Anta Diop University",
+    "type": "Audience",
+    "diplome": "Master in Health Sciences, Specialization: Biological Sciences, Specialization: Biochemistry and Molecular Biology, Biochemistry and Genetic Engineering option (FMPO)",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Dakar",
+    "domaine": "Health Sciences"
+    
+  },
+  {
+    "nom": "UGB-Gaston Berger University of Saint-Louis",
+    "type": "Audience",
+    "diplome": "Diploma in Electromechanical Design Engineering from the Polytechnic Institute of Saint Louis (IPSL)",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Saint-Louis",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UADB-Alioune DIOP University of Bambey",
+    "type": "Audience",
+    "diplome": "Bachelor's degree in Legal Engineering/Environmental and Land Management from the UFR Economics, Management and Legal Engineering (ECOMIJ)",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Diourbel (Bambey)",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UADB-Alioune DIOP University of Bambey",
+    "type": "Audience",
+    "diplome": "Master's Degree in Mathematics and Applications, Probability and Statistics Option from the UFR of Applied Sciences and Information and Communication Technologies",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Diourbel (Bambey)",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UADB-Alioune DIOP University of Bambey",
+    "type": "Private",
+    "diplome": "Bachelor's degree in Mathematics from the UFR of Applied Sciences and Information and Communication Technologies (SATIC)",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2025",
+    "localisation": "Diourbel (Bambey)",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "EPT-Polytechnic School of Thiès",
+    "type": "Audience",
+    "diplome": "Diploma in Design Engineering in Computer Engineering and Telecommunications",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2021",
+    "localisation": "Thies",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "IADL-African Institute for Local Development",
+    "type": "Private",
+    "diplome": "Development Project Management License",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2021",
+    "localisation": "Thies",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "IPJI-Institute of Legal and Real Estate Professions",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Judicial Careers",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "IMES/UCAO-Marist Institute of Higher Education",
+    "type": "Private",
+    "diplome": "Bachelor's degree in Political Science and International Relations",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "UNIPRO-Professional Universe",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Marketing and Strategy",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ISJA-Saint Joan of Arc Post-Bac Institute of Dakar",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Commerce and International Affairs",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "UNIS-University of the Sahel",
+    "type": "Private",
+    "diplome": "Degree in Private Law",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "EC2LT-Central School of Free Software and Telecommunications",
+    "type": "Private",
+    "diplome": "Multimedia Internet and Communication License",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "SUP'Info - Higher School of Computer Science",
+    "type": "Private",
+    "diplome": "Computer and telecoms network maintenance license (LST-MRIT)",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "ESUP Dakar - Higher School of Commerce and Management",
+    "type": "Private",
+    "diplome": "Master's in Audit and Management Control",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ESUP Dakar - Higher School of Commerce and Management",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Marketing",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "EMIA Dakar",
+    "type": "Private",
+    "diplome": "Bachelor's degree in agricultural sciences, agri-food option",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Agricultural Sciences"
+    
+  },
+  {
+    "nom": "EMIA Dakar",
+    "type": "Private",
+    "diplome": "Civil Engineering Degree",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "AFI-EU-The University of Business",
+    "type": "Private",
+    "diplome": "Master in International Business Management (MAI)",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "AKADEMIA - School of Law and Political Science (Akademia Dakar)",
+    "type": "Private",
+    "diplome": "Master's in Legal, Tax and Financial Engineering",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "AKADEMIA - School of Law and Political Science (Akademia Dakar)",
+    "type": "Private",
+    "diplome": "Master's degree in political science, international relations and public action",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "ESGIB-Higher School of Industrial and Biological Engineering",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Chemical Industry Engineering",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UNCHK-Cheikh Hamidou Kane Digital University",
+    "type": "Audience",
+    "diplome": "Bachelor's degree in Entrepreneurship, ICT Product and Service Business Management course, from the Senegalese Youth Entrepreneurship Program (PSEJ)",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "UAM-Amadou Mahtar MBOW University",
+    "type": "Audience",
+    "diplome": "Environmental Degree from the Higher School of Mines, Geology and the Environment (ESMGE)",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UAM-Amadou Mahtar MBOW University",
+    "type": "Audience",
+    "diplome": "Bachelor's degree in Applied Economics from the School of Economics and Management (HEEG)",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "UCAD - Faculty of Medicine, Pharmacy and Odontology (FMPO)",
+    "type": "Audience",
+    "diplome": "Diploma of Specialized Studies in Surgical Sciences, specialty Anesthesia-Resuscitation",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Health Sciences"
+    
+  },
+  {
+    "nom": "UCAD - Faculty of Medicine, Pharmacy and Odontology (FMPO)",
+    "type": "Audience",
+    "diplome": "Diploma of Specialized Studies in Biological Sciences, specializing in Clinical Biology",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Health Sciences"
+    
+  },
+  {
+    "nom": "ENSAE-National School of Statistics and Economic Analysis Pierre NDIAYE",
+    "type": "Audience",
+    "diplome": "Higher Technician Diploma in Statistics",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ENSAE-National School of Statistics and Economic Analysis Pierre NDIAYE",
+    "type": "Audience",
+    "diplome": "Higher Technician Diploma in Statistics",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ENSAE-National School of Statistics and Economic Analysis Pierre NDIAYE",
+    "type": "Audience",
+    "diplome": "Diploma in Statistical Works Engineering",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ENSAE-National School of Statistics and Economic Analysis Pierre NDIAYE",
+    "type": "Audience",
+    "diplome": "Diploma in Statistician and Economist Engineering",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "UGB-Gaston Berger University of Saint-Louis",
+    "type": "Audience",
+    "diplome": "Master's degree in Science and Technology of Physical and Sports Activities (Education and Motor Skills) from the UFR Sciences of Education, Training and Sport",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Saint-Louis",
+    "domaine": "Education and Training Sciences"
+    
+  },
+  {
+    "nom": "UGB-Gaston Berger University of Saint-Louis",
+    "type": "Audience",
+    "diplome": "Master's Degree in Production and Processing of Agricultural Products, Specialty, Plant Production and Agronomy (PVA) from the UFR Agronomic Sciences, Aquaculture and Food Technologies",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Saint-Louis",
+    "domaine": "Agricultural Sciences"
+    
+  },
+  {
+    "nom": "UGB-Gaston Berger University of Saint-Louis",
+    "type": "Audience",
+    "diplome": "Master's Degree in Production and Processing of Agricultural Products, Specialization: Fisheries Production and Management of Aquatic Ecosystems, from the UFR Agronomic Sciences, Aquaculture and Food Technologies",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Saint-Louis",
+    "domaine": "Agricultural Sciences"
+    
+  },
+  {
+    "nom": "DAUST-Dakar American University of Science & Technology",
+    "type": "Private",
+    "diplome": "Mechanical Engineering Diploma",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Thies (M'bour)",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "ISDL-Higher Institute of Local Development",
+    "type": "Private",
+    "diplome": "Master's in Organizational Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2021",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ISDL-Higher Institute of Local Development",
+    "type": "Private",
+    "diplome": "License in Organizational Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2021",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ISM-Higher Institute of Management of Dakar",
+    "type": "Private",
+    "diplome": "Master Business Administration",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "UNCHK-Cheikh Hamidou Kane Digital University",
+    "type": "Audience",
+    "diplome": "Degree in Digital Communication",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Letters, Languages and Arts"
+    
+  },
+  {
+    "nom": "UCAD - Faculty of Medicine, Pharmacy and Odontology (FMPO)",
+    "type": "Audience",
+    "diplome": "Master's Degree in Immunology and Infection from the Department of Applied Biological and Pharmaceutical Sciences",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Health Sciences"
+    
+  },
+  {
+    "nom": "IPD Thomas Sankara-Polytechnic Institute of Dakar",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in International Business",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2022",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "UCAO-ISCG-Catholic Higher Institute of Management Mgr Maixent COLY-Ziguinchor",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Management Information Technology",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Ziguinchor",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UDB-Dakar Bourguiba University",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Network Systems and Telecommunications (SRT)",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UDB-Dakar Bourguiba University",
+    "type": "Private",
+    "diplome": "Bachelor's degree in Software Engineering",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UDB-Dakar Bourguiba University",
+    "type": "Private",
+    "diplome": "Master in Audit and Management Control (ACG)",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "UDB-Dakar Bourguiba University",
+    "type": "Private",
+    "diplome": "Bachelor of Science in Language and Business Engineering (LA)",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Letters, Languages and Arts"
+    
+  },
+  {
+    "nom": "UDB- Dakar Bourguiba University",
+    "type": "Private",
+    "diplome": "Degree in Computer Methods Applied to Management (MIAGE)",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "ISJA-Saint Joan of Arc Post-Bac Institute of Dakar",
+    "type": "Private",
+    "diplome": "Degree in Quality, Safety, Environment and Food, option: Agri-food Industries",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "IPP-Pan-African Polytechnic Institute",
+    "type": "Private",
+    "diplome": "Professional License in Architecture",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "ISI Dakar-Higher Institute of Computer Science",
+    "type": "Private",
+    "diplome": "Professional License in Accounting-Finance",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ENSUP Africa - Private Higher Education Establishment in Management, Finance and Administration",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Business and Community Administration",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ESGIB-Higher School of Industrial and Biological Engineering",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Food Industry Engineering",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ESGIB-Higher School of Industrial and Biological Engineering",
+    "type": "Private",
+    "diplome": "Bachelor's degree in Biological Engineering",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Health Sciences"
+    
+  },
+  {
+    "nom": "ESEBAT - Higher School of Electricity, Construction and Public Works",
+    "type": "Private",
+    "diplome": "Master's in Hydraulics and Sanitation",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Human and Social Sciences"
+    
+  },
+  {
+    "nom": "UNIPRO",
+    "type": "Private",
+    "diplome": "Degree in Quality, Hygiene, Safety and Environment Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ISCOM-Higher Institute of Commerce and Management",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Transit Transport Logistics",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "UNIPRO",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Civil Engineering",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UNIPRO",
+    "type": "Private",
+    "diplome": "Bachelor's degree in Computer Engineering",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "IPAIM of THIES - Private African Institute in Computer Science and Management",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Network and Telecommunications Administration",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Thies",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UAHB-Amadou Hampathé Ba University",
+    "type": "Private",
+    "diplome": "Professional Master's Degree in Legal Sciences: Specializing in Judicial Career and Criminal Sciences",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "UDB- Dakar Bourguiba University",
+    "type": "Private",
+    "diplome": "Master in Network Systems and Telecommunications (SRT)",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UDB- Dakar Bourguiba University",
+    "type": "Private",
+    "diplome": "Master in Software Engineering (GL)",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UDB- Dakar Bourguiba University",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Financial and Accounting Sciences and Techniques (STFC)",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "UDB- Dakar Bourguiba University",
+    "type": "Private",
+    "diplome": "Bachelor of Management Sciences (SG)",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "UDB- Dakar Bourguiba University",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Management Sciences and International Business Law (SGDAI)",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "UNCHK-Cheikh Hamidou Kane Digital University- Science, Technology and Digital Center",
+    "type": "Audience",
+    "diplome": "Master's in Software Engineering",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UNCHK-Cheikh Hamidou Kane Digital University-Economic Sciences Center",
+    "type": "Audience",
+    "diplome": "Bachelor's degree in Political Science",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "UASZ-Assane Seck University of Ziguinchor-UFR Economic and Social Sciences",
+    "type": "Audience",
+    "diplome": "Bachelor's Degree in Tourism",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Ziguinchor",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "UASZ-Assane Seck University of Ziguinchor - Department of Economic and Social Sciences",
+    "type": "Audience",
+    "diplome": "Degree in Public Economic Law",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Ziguinchor",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "UADB-Alioune DIOP University of Bambey- UFR Economics, Management and Legal Engineering (ECOMIJ)",
+    "type": "Audience",
+    "diplome": "Public Administration License",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Diourbel (Bambey)",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "UADB-Alioune DIOP University of Bambey- UFR Economics, Management and Legal Engineering (ECOMIJ)",
+    "type": "Audience",
+    "diplome": "Business Law Degree",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Diourbel (Bambey)",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "UGB-Gaston Berger University of Saint Louis- UFR Education, Training and Sports Sciences",
+    "type": "Audience",
+    "diplome": "Master of Education",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Saint-Louis",
+    "domaine": "Education and Training Sciences"
+    
+  },
+  {
+    "nom": "UGB-Gaston Berger University of Saint-Louis- Department of Agronomic Sciences, Aquaculture and Food Technologies",
+    "type": "Audience",
+    "diplome": "Master's degree in production and processing of agricultural products, option Agri-food technologies",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Saint-Louis",
+    "domaine": "Agricultural Sciences"
+    
+  },
+  {
+    "nom": "UCAD - Faculty of Medicine, Pharmacy and Odontology (FMPO)",
+    "type": "Audience",
+    "diplome": "Master's degree in Health Sciences, specializing in Biological Sciences, Specializing in Immunology and Infection",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Health Sciences"
+    
+  },
+  {
+    "nom": "ESUP Dakar-HIGH SCHOOL OF BUSINESS AND MANAGEMENT",
+    "type": "Private",
+    "diplome": "Banking Insurance Finance License",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2021",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ESUP Dakar-HIGH SCHOOL OF BUSINESS AND MANAGEMENT",
+    "type": "Private",
+    "diplome": "Transport Logistics License",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2021",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "SUPDECO-Higher School of Commerce",
+    "type": "Private",
+    "diplome": "Master of Science in Management with a focus on Business Law and Taxation",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2018",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "SUPDECO-Higher School of Commerce",
+    "type": "Private",
+    "diplome": "Master's in Maritime Transport",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2021",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "AFI-EU-The University of Business",
+    "type": "Private",
+    "diplome": "Computer Science and Networks Degree",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2022",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "AFI- EU",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Strategy and Business Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2021",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ISI Dakar-Higher Institute of Computer Science",
+    "type": "Private",
+    "diplome": "Professional Master's Degree in Software Engineering",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2018",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UGB-Gaston Berger University of Saint-Louis",
+    "type": "Audience",
+    "diplome": "State Diploma of Doctor of Medicine",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Saint-Louis",
+    "domaine": "Health Sciences"
+    
+  },
+  {
+    "nom": "UASZ-Assane Seck University of Ziguinchor",
+    "type": "Audience",
+    "diplome": "Bachelor's Degree in History and Civilizations",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Ziguinchor",
+    "domaine": "Letters, Languages and Arts"
+    
+  },
+  {
+    "nom": "UGB-Gaston Berger University of Saint-Louis",
+    "type": "Audience",
+    "diplome": "Bachelor's Degree in Sociology",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Saint-Louis",
+    "domaine": "Letters, Languages and Arts"
+    
+  },
+  {
+    "nom": "ENSUP AFRIQUE - Private Higher Education Establishment in Management, Finance and Administration",
+    "type": "Private",
+    "diplome": "Master's Degree in Legal and Tax Business Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "ISI Dakar-Higher Institute of Computer Science",
+    "type": "Private",
+    "diplome": "Engineering Diploma in Computer Technology",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "IPD Thomas Sankara-Polytechnic Institute of Dakar",
+    "type": "Private",
+    "diplome": "Master in Human Resources Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Education and Training Sciences"
+    
+  },
+  {
+    "nom": "IPD Thomas Sankara-Polytechnic Institute of Dakar",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Human Resources Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Education and Training Sciences"
+    
+  },
+  {
+    "nom": "IPD Thomas Sankara-Polytechnic Institute of Dakar",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Finance and Accounting",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "UAHB-Amadou Hampaté University BA",
+    "type": "Private",
+    "diplome": "Professional License in Finance-Accounting",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "UAHB-Amadou Hampaté University BA",
+    "type": "Private",
+    "diplome": "Professional Master's Degree in Information and Communication Sciences and Technologies (ICTS): Specialization in Computer Science",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UAHB-Amadou Hampaté University BA",
+    "type": "Private",
+    "diplome": "Bachelor's degree in Legal Sciences: specializing in Private Law",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "ICAGI-Amadou Makhtar MBOW-African Community Institute of Management and Engineering",
+    "type": "Private",
+    "diplome": "Professional License in Banking, Finance, and Insurance",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "AFI - University of Business",
+    "type": "Private",
+    "diplome": "Bachelor's degree in Banking, Insurance, and Finance",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ISJA-Saint Joan of Arc Post-Bac Institute of Dakar",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Logistics and Transport Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ISJA-Saint Joan of Arc Post-Bac Institute of Dakar",
+    "type": "Private",
+    "diplome": "Degree in Quality, Environmental and Food Safety: Hygiene, Safety, Environment",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ISJA-Saint Joan of Arc Post-Bac Institute of Dakar",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Business and Administration Management",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "UCAO ISCG-Catholic Higher Institute of Management Mgr Maixent COLY-Ziguinchor",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Accounting and Finance",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "IPP-Pan-African Polytechnic Institute",
+    "type": "Private",
+    "diplome": "Professional License in Civil Engineering",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "AFI-UE-University of Business",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in International Business Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "UAHB-Amadou Hampathé Ba University",
+    "type": "Private",
+    "diplome": "Research and Professional Master's Degree in Legal Sciences: Specializing in Public Management and International Relations",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "SUPdeCO-Dakar Business School",
+    "type": "Private",
+    "diplome": "Master's Degree in Logistics and Transport Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "THELMA-Institut Tourism Hospitality Event and Luxury Management",
+    "type": "Private",
+    "diplome": "Bachelor in Luxury Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "BEM-Bordeaux Management School",
+    "type": "Private",
+    "diplome": "Degree in Statistics and Business Intelligence",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "ICAGI-Amadou Makhtar MBOW-African Community Institute of Management and Engineering",
+    "type": "Private",
+    "diplome": "Professional License in Accounting and Finance",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ISM-Higher Institute of Management",
+    "type": "Private",
+    "diplome": "Master in Business Administration (MBA)",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ISM-Higher Institute of Management",
+    "type": "Private",
+    "diplome": "Master in Quality, Hygiene, Safety and Environment",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ISM-Higher Institute of Management",
+    "type": "Private",
+    "diplome": "Master's degree in political science and international relations",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "ESGIB-Higher School of Industrial and Biological Engineering",
+    "type": "Private",
+    "diplome": "Degree in Hygiene, Quality, Safety and Environment",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "IFAGE-Institute for Training in Insurance and Business Management",
+    "type": "Private",
+    "diplome": "Professional License in Actuarial Science",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "ISMO-Higher Institute of Organizational Management",
+    "type": "Private",
+    "diplome": "Master's in Project Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ISMO-Higher Institute of Organizational Management",
+    "type": "Private",
+    "diplome": "Bachelor's degree in Economics and Management: Project Management option",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ESGE-Higher School of Engineering",
+    "type": "Private",
+    "diplome": "Degree in Energy",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "ESGE-Higher School of Engineering",
+    "type": "Private",
+    "diplome": "Degree in Industrial Computing",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "ICAGI- Amadou Makhtar MBOW-African Community Institute of Management and Engineering",
+    "type": "Private",
+    "diplome": "Professional License in Information Systems and Technology",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "ENSUP Africa - Private Higher Education Establishment in Management, Finance and Administration",
+    "type": "Private",
+    "diplome": "Marketing Communication License",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Letters, Languages and Arts"
+    
+  },
+  {
+    "nom": "ENSUP Africa - Private Higher Education Establishment in Management, Finance and Administration",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Financial Management and Accounting",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ESEBAT - Higher School of Electricity, Construction and Public Works",
+    "type": "Private",
+    "diplome": "Renewable Energy License",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "SUP of Health-Higher Institute of Health Sciences",
+    "type": "Private",
+    "diplome": "Bachelor's degree in Nursing and Midwifery, Nursing option",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Health Sciences"
+    
+  },
+  {
+    "nom": "SUP of Health-Higher Institute of Health Sciences",
+    "type": "Private",
+    "diplome": "Bachelor's degree in Nursing and Obstetrics, Midwifery option",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2022",
+    "localisation": "Dakar",
+    "domaine": "Health Sciences"
+    
+  },
+  {
+    "nom": "AFI-The University of Business",
+    "type": "Private",
+    "diplome": "Master's in Legal and Tax Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "AFI-The University of Business",
+    "type": "Private",
+    "diplome": "Legal and Tax Management License",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "AFI-The University of Business",
+    "type": "Private",
+    "diplome": "Master's in Banking, Insurance, and Finance",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "USSD-University of Health Sciences of Dakar",
+    "type": "Private",
+    "diplome": "State Diploma of Doctor of Pharmacy",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Health Sciences"
+    
+  },
+  {
+    "nom": "ESTM-Higher School of Technology and Management",
+    "type": "Private",
+    "diplome": "Master's in Telecommunications and Networks",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "ESTM-Higher School of Technology and Management",
+    "type": "Private",
+    "diplome": "Master's in Finance and Accounting",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ESTM-Higher School of Technology and Management",
+    "type": "Private",
+    "diplome": "Telecommunications and Networks Degree",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "ESTM-Higher School of Technology and Management",
+    "type": "Private",
+    "diplome": "Finance-Accounting Degree",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ESTM-Higher School of Technology and Management",
+    "type": "Private",
+    "diplome": "Teleinformatics Degree: Software Engineering and Network Administration Course",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UAHB-Amadou Hampathé Ba University",
+    "type": "Private",
+    "diplome": "Professional degree in Information and Communication Sciences and Technologies: Specialty: Networks and Telecommunications",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UAHB-Amadou Hampathé Ba University",
+    "type": "Private",
+    "diplome": "Professional Master's Degree in Information and Communication Sciences and Technologies: Specialty: Networks and Telecommunications",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UAHB-Amadou Hampathé Ba University",
+    "type": "Private",
+    "diplome": "Professional degree in Agri-Food Sciences: Specialty: Agronomy and Plant Production",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Human and Social Sciences"
+    
+  },
+  {
+    "nom": "UAHB-Amadou Hampathé Ba University",
+    "type": "Private",
+    "diplome": "Professional Master's in Management Sciences: Specialty: Finance-Accounting",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ISS Mbour-Higher Institute of Health of Mbour",
+    "type": "Private",
+    "diplome": "Bachelor's degree in Nursing and Obstetrics, Midwifery option",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Thies (M'bour)",
+    "domaine": "Health Sciences"
+    
+  },
+  {
+    "nom": "ISS Mbour-Higher Institute of Health of Mbour",
+    "type": "Private",
+    "diplome": "Bachelor's degree in Nursing and Midwifery, Nursing option",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Thies (M'bour)",
+    "domaine": "Health Sciences"
+    
+  },
+  {
+    "nom": "BEM-Bordeaux Management School",
+    "type": "Private",
+    "diplome": "Bachelor's degree in Agribusiness and Industry Specialties: -Agro business- Agro-industry",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Agricultural Sciences"
+    
+  },
+  {
+    "nom": "ISM-Higher Institute of Management",
+    "type": "Private",
+    "diplome": "Business Law Degree",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "ISM-Higher Institute of Management",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Computer Science Applied to Business Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "SUPDECO-Higher School of Commerce",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Networks, Systems and Security",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "SUPDECO-Higher School of Commerce",
+    "type": "Private",
+    "diplome": "Master of Science in Management: Audit Management Control",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "SUPDECO-Higher School of Commerce",
+    "type": "Private",
+    "diplome": "Bachelor's degree in Software Engineering",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "AFI-The University of Business",
+    "type": "Private",
+    "diplome": "Master's in Quality, Hygiene, Safety, Environment and Audit",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "UAHB-Amadou Hampathé Ba University",
+    "type": "Private",
+    "diplome": "Bachelor of Arts in Community Health",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Health Sciences"
+    
+  },
+  {
+    "nom": "UAHB-Amadou Hampathé Ba University",
+    "type": "Private",
+    "diplome": "Professional Master's Degree in Legal Sciences: Specializing in Maritime and Port Activities",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "Multinational Higher School of Telecommunications",
+    "type": "Audience",
+    "diplome": "Professional degree in “Telecommunications and IT, specializing in: Network Administration and Security (ASR)”",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2021",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "CTD-Trainmar Center of Dakar",
+    "type": "Private",
+    "diplome": "Master's in Logistics and Transport",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ICAGI-African Community Institute of Management and Engineering",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Information Systems and Technologies",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "ISCOM-Higher Institute of Commerce and Management",
+    "type": "Private",
+    "diplome": "Bachelor of International Commerce (LCI)",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ESMP-Higher School of Project Management",
+    "type": "Private",
+    "diplome": "Master in Project Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2022",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "IESMD-Institute of Advanced Studies in Management and Law",
+    "type": "Private",
+    "diplome": "Bachelor's Degree in Business Law",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "UADB-Alioune DIOP University of Bambey",
+    "type": "Audience",
+    "diplome": "Bachelor's Degree in Statistics and Business Intelligence",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Diourbel (Bambey)",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UNCHK-Cheikh Hamidou Kane Digital University",
+    "type": "Audience",
+    "diplome": "Bachelor's Degree in Legal Sciences, Public Law Course",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "UGB-Gaston Berger University of Saint-Louis",
+    "type": "Audience",
+    "diplome": "Bachelor of Science and Technology, Applied Physics Course",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Saint-Louis",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UGB-Gaston Berger University of Saint-Louis",
+    "type": "Audience",
+    "diplome": "Master of French",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Saint-Louis",
+    "domaine": "Letters, Languages and Arts"
+    
+  },
+  {
+    "nom": "UGB-Gaston Berger University of Saint-Louis",
+    "type": "Audience",
+    "diplome": "French degree",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Saint-Louis",
+    "domaine": "Letters, Languages and Arts"
+    
+  },
+  {
+    "nom": "UGB-Gaston Berger University of Saint-Louis",
+    "type": "Audience",
+    "diplome": "Bachelor's degree in Science and Technology, Electronics and Telecommunications course",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Saint-Louis",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UAD-Alioune Diop University",
+    "type": "Audience",
+    "diplome": "Master's in Applied Econometrics; Development Economics Option",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Diourbel (Bambey)",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "UNCHK-Cheikh Hamidou Kane Digital University",
+    "type": "Audience",
+    "diplome": "Bachelor's degree in Legal Sciences, Private Law course",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "UGB-Gaston Berger University",
+    "type": "Audience",
+    "diplome": "Bachelor of Science and Technology, Specializing in Applied Mathematics",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Saint-Louis",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UGB-Gaston Berger University",
+    "type": "Audience",
+    "diplome": "Bachelor of Applied Foreign Languages (LEA)",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Saint-Louis",
+    "domaine": "Letters, Languages and Arts"
+    
+  },
+  {
+    "nom": "AFI-The University of Business",
+    "type": "Private",
+    "diplome": "Master in Hygiene, Quality Safety, Environment and Audit",
+    "decision": "Non-Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "ISM Dakar - Higher Institute of Management of Dakar",
+    "type": "Private",
+    "diplome": "Master's in Political Science and International Relations",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2024",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "UGB-Gaston Berger University of Saint Louis",
+    "type": "Audience",
+    "diplome": "Geography Degree",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Saint-Louis",
+    "domaine": "Education and Training Sciences"
+    
+  },
+  {
+    "nom": "UNCHK-Cheikh Hamidou Kane Digital University",
+    "type": "Audience",
+    "diplome": "Application Development License, Web and Mobile course",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UGB-Gaston Berger University of Saint-Louis",
+    "type": "Audience",
+    "diplome": "English degree",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Saint-Louis",
+    "domaine": "Letters, Languages and Arts"
+    
+  },
+  {
+    "nom": "UGB-Gaston Berger University of Saint-Louis",
+    "type": "Audience",
+    "diplome": "Master in Tourism and Hotel Business Management (METH)",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Saint-Louis",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "UNCHK-Cheikh Hamidou Kane Digital University",
+    "type": "Audience",
+    "diplome": "Bachelor's Degree in Graphic and Digital Art",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Letters, Languages and Arts"
+    
+  },
+  {
+    "nom": "ISAET UCAO-Higher Institute of Business Administration of THIES",
+    "type": "Private",
+    "diplome": "Professional Degree in Political Science and International Relations",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Legal, Political and Administrative Sciences"
+    
+  },
+  {
+    "nom": "ISM-Higher Institute of Management of Dakar",
+    "type": "Private",
+    "diplome": "Master in Procurement",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "AFI-The University of Business",
+    "type": "Private",
+    "diplome": "Computer Science and Networks Degree",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2022",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UNCHK-Cheikh Hamidou Kane Digital University",
+    "type": "Audience",
+    "diplome": "Master of Sociology Course 1: Sociology of professional activities",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Education and Training Sciences"
+    
+  },
+  {
+    "nom": "IESMD-Institute of Advanced Studies in Management and Law",
+    "type": "Private",
+    "diplome": "Professional License in Management",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2021",
+    "localisation": "Dakar",
+    "domaine": "Economics and Management"
+    
+  },
+  {
+    "nom": "Assane Seck University of Ziguinchor",
+    "type": "Audience",
+    "diplome": "Master of Chemistry, specialty, Solid State and Materials Chemistry (CSM)",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Dakar",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UASZ-Assane Seck University of Ziguinchor",
+    "type": "Audience",
+    "diplome": "Agroforestry License",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Ziguinchor",
+    "domaine": "Agricultural Sciences"
+    
+  },
+  {
+    "nom": "UASZ-Assane Seck University of Ziguinchor",
+    "type": "Audience",
+    "diplome": "Geography degree",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Ziguinchor",
+    "domaine": "Human and Social Sciences"
+    
+  },
+  {
+    "nom": "UASZ-Assane Seck University of Ziguinchor",
+    "type": "Audience",
+    "diplome": "State Diploma of Doctor of Medicine",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Ziguinchor",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UASZ-Assane Seck University of Ziguinchor",
+    "type": "Audience",
+    "diplome": "Bachelor of Mathematics",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Ziguinchor",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UASZ-Assane Seck University of Ziguinchor",
+    "type": "Audience",
+    "diplome": "Master of Materials Chemistry, specializing in “Synthesis, Organic and Natural Products” (SOPN)",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Ziguinchor",
+    "domaine": "Science and Technology"
+    
+  },
+  {
+    "nom": "UASZ-Assane Seck University of Ziguinchor",
+    "type": "Audience",
+    "diplome": "Bachelor of Physics",
+    "decision": "Accredited Program",
+    "annee_accreditation": "2023",
+    "localisation": "Ziguinchor",
+    "domaine": "Science and Technology"
+    
+  }
+]
